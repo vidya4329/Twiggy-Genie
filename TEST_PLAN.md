@@ -1,0 +1,12 @@
+# Test checklist
+- GET /health returns status ok.
+- Search vegetarian spicy food under ₹300 with peanut allergy; Peanut Chaat must be excluded.
+- Add m1 to demo-user cart.
+- Preview with vegetarian=true and allergies=peanuts.
+- POST /api/orders with confirmed=false must fail.
+- POST /api/orders with confirmed=true should return order ID if checks pass.
+- Track with GET /api/orders/{id}/status.
+- Change quantity and remove a cart line.
+- Browse restaurants and open a menu.
+- Run `python -m unittest -v`.
+- Repeat using official dataset and all hidden test cases from the complete statement.

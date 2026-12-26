@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Twiggy Genie</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>🍽 Twiggy Genie</header>
+<main class="wrap">
+  <section class="hero">
+    <h1>Your AI food ordering assistant</h1>
+    <p>Tell Genie what you want. It checks menu details, budget, dietary preference and recorded allergens.</p>
+  </section>
+  <div class="grid">
+    <section class="panel">
+      <h2>Chat with Genie</h2>
+      <p class="muted">Example: spicy vegetarian food under ₹300, allergic to peanuts, in Hyderabad.</p>
+      <div id="chat"><div class="bubble">Hello! What would you like to eat?</div></div>
+      <textarea id="prompt-input" placeholder="Describe your food request..." aria-label="Food request"></textarea>
+      <button id="find-btn">Find food</button>
+      <button id="browse-btn">Browse restaurants</button>
+      <div id="results"></div>
+    </section>
+    <aside class="panel">
+      <h2>Your cart</h2>
+      <div id="cart">Empty</div>
+      <h3>Checkout checks</h3>
+      <label class="muted">Budget (₹)<input id="budget" type="number" min="0" placeholder="No limit"></label>
+      <label class="muted">Diet<select id="dietary"><option value="">Any</option><option value="vegetarian">Vegetarian only</option></select></label>
+      <label class="muted">Allergies (comma separated)<input id="allergies" placeholder="e.g. peanuts, milk"></label>
+      <button id="review-btn">Review order</button>
+      <div id="review"></div>
+      <h3>Track order</h3>
+      <input id="order-id" placeholder="Order ID, e.g. ord_1a2b3c4d5e" aria-label="Order ID">
+      <button id="track-btn">Track</button>
+      <div id="tracking"></div>
+    </aside>
+  </div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
